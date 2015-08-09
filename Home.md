@@ -1,9 +1,4 @@
-**Gem that allows use `ltree` in ActiveRecord models**.
+Welcome to the PgLtee Wiki where you'll find lots of additional information about PgLtee and answers to the most frequently asked questions.
 
-It uses a implementation based around PostgreSQL's [ltree](http://www.postgresql.org/docs/current/static/ltree.html) data type, associated functions and operators.
-
-|               |                                  |
-|---------------|:--------------------------------:|
-| **Author**    | Andrei Panamarenka               |
-| **Version**   | 1.0.0 (Aug 10, 2015)             |
-| **License**   | Released under the MIT license.  |
+* [Getting Started](https://github.com/sjke/pg_ltree/wiki/Getting-Started)
+* [Documentation](http://rubydoc.info/github/sjke/pg_ltree)
