@@ -11,21 +11,9 @@ After you install PgLtree and add it to your Gemfile, you need to create migrati
 ```ruby
 class MyModel < ActiveRecord::Migration
   def change
+    enable_extension 'ltree'
     add_column :my_model, :path, :ltree
     add_index :my_model, :path, using: :gist
-
-    reversible do |dir|
-      dir.up do
-        execute <<-SQL
-          CREATE EXTENSION IF NOT EXISTS ltree;
-        SQL
-      end
-      dir.down do
-        execute <<-SQL
-          DROP EXTENSION IF NOT EXISTS ltree;
-        SQL
-      end
-    end
   end
 end
 ```
