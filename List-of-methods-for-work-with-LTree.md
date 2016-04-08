@@ -15,8 +15,8 @@
  * ``.leaf?`` Current node is leaf?
  * ``.self_and_ancestors`` Ancestors with self
  * ``.ancestors`` Ancestors without self
- * ``.self_and_descendents`` Descendents with self
- * ``.descendents`` Descendents without self
+ * ``.self_and_descendants`` Descendants with self
+ * ``.descendants`` Descendants without self
  * ``.self_and_siblings`` Siblings with self
  * ``.siblings`` Siblings without self
  * ``.children`` Children of current node
