@@ -2,7 +2,7 @@
 
 ## Class Methods:
  * ``#roots`` Root nodes
- * ``#depth(depth)`` Nodes on the depth
+ * ``#at_depth(depth)`` Nodes on the depth
  * ``#leaves`` Leaves nodes
  * ``#where_path_liked`` Nodes when path liked the lquery
 
